@@ -61,7 +61,24 @@
 #v(1em)
 
 // ----------------------------------------------------------------------------
+= Abstract
+How should a resource-limited visual system organize its representations to support selective, incremental, and flexible computation in a dynamic environment?
+
+How do we keep track of an object when the information we need about it
+changes from moment to moment? We propose that visual working memory
+(VWM) lets us compute *selectively*, *incrementally*, and *flexibly* on
+a changing scene. 
+
+By _selective_, you have the ability to focus on a particular detail of an object at the expense of other details, or focus on a specific object at the expense of others. 
+
+Computation is _incremental_ to the extent that we can maintain dynamic, up-to-date representations of objects. 
+
+And it is _flexible_ to the degree that we can specify arbitrary objectives to simulate, store, and retrieve in visual working memory. 
+
+(more generally, what happens in visual working memory when you play 3-card monte?)
+
 = Goals and Phenomena
+
 
 == Phenomena to model
 
@@ -89,6 +106,14 @@ References:@balaban-2017-online-resetting@balaban-2018-selective-reset@balaban-2
   nothing perceptually salient changes; if the event is explained (a hole behind
   the occluder), no reset occurs and the vanished item stays in memory
   @balaban-2024-intuitive-physics.
+
+=== Representational Decay
+Perception provides a continuous stream of input to support maintaining representations of object properties in VWM. When perceptual input is interrupted (via occlusion, disappearance, etc), maintenance is still possible, but requires more work. For example, Charlie Wu and Jeremy Wolfe's Multiple Object Awareness paradigm showed people could guess above random chance when looking for a random target in an identity tracking paradigm. This suggests a combination of discrete and continuous representations (ie; the discrete existence of some identity, with a graded representation of its position).  
+@wu2018new
+
+=== Query-able
+Working memory should be query-able, with some confidence. I should be able to arbitrarily index into "the red item", or "the item in the top left corner". Support for cue-ing is a core part of how behavioral experiments are run. 
+
 
 == Correspondence with R3
 
